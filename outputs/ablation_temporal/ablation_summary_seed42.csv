@@ -1,0 +1,4 @@
+Model,Event-F1,Precision,Recall,Gaze-Deviation F1,Unauthorized-Person F1,Leave-Seat F1,Face-Not-Visible F1,Params,Inference Latency(ms),Status,Run Dir
+MS-TCN,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,missing,C:\Users\ocean\Desktop\proctor_project\Abnormal_behavior_detection_model-V2\outputs\ablation_temporal\mstcn\seed42
+MS-TCN + Transformer,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,missing,C:\Users\ocean\Desktop\proctor_project\Abnormal_behavior_detection_model-V2\outputs\ablation_temporal\mstcn_transformer\seed42
+MS-TCN + Mamba,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,TODO,missing,C:\Users\ocean\Desktop\proctor_project\Abnormal_behavior_detection_model-V2\outputs\ablation_temporal\mstcn_mamba\seed42
