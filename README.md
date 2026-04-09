@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Abnormal_behavior_detection_model-V2
 
 V2 trainer for the new 5-label visual anomaly system:
@@ -32,3 +33,6 @@ V2 trainer for the new 5-label visual anomaly system:
   promoted to a strong positive label.
 - Validation metrics are computed on full-video timelines, not only on flattened
   training windows.
+=======
+# Abnormal_behavior_detection_model-V2
+>>>>>>> 75a861d1cc3e2ade62e9ce97f2f83e083769c0d1
